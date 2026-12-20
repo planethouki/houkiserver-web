@@ -6,11 +6,11 @@
       <div class="comet" aria-hidden="true"><span>✦</span></div>
 
       <div class="hero-content">
-        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">ほうき鯖</p>
-        <h1>ふつうの<br><span>サバイバルサーバー</span></h1>
+        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">Java版 Minecraft サーバー</p>
+        <h1>ほうき鯖</h1>
         <p class="hero-copy">
-          対人戦なし。少人数で落ち着いて、採掘・建築・冒険を楽しむ<br class="desktop-only">
-          Java版 Minecraft サバイバルサーバーです。
+          対人戦なし・最大9人のサバイバルサーバーです。<br class="desktop-only">
+          資源ワールドで素材を集めて、拠点ワールドで建築や冒険ができます。
         </p>
 
         <div class="hero-actions">
@@ -39,16 +39,15 @@
         </div>
       </div>
 
-      <a class="scroll-cue" href="#join" aria-label="冒険の流れを見る">
+      <a class="scroll-cue" href="#join" aria-label="参加の流れを見る">
         <span>下へ</span><i aria-hidden="true" />
       </a>
     </section>
 
     <section id="join" class="section journey-section">
       <div class="section-heading journey-heading">
-        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">はじめての冒険</p>
-        <h2>小さな仮拠点から、<br><span>あなたの世界へ。</span></h2>
-        <p>サーバーに接続したあと、どんな冒険が待っているのかをご案内します。</p>
+        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">はじめかた</p>
+        <h2>参加してからの流れ</h2>
       </div>
 
       <div class="journey-list">
@@ -57,24 +56,21 @@
             <img src="/1-world-spawn.png" alt="ほうき鯖の初期スポーン地点" width="1920" height="1080" loading="lazy">
           </figure>
           <div class="journey-copy">
-            <span class="step-index">手順 01</span>
-            <p class="world-label">初期スポーン</p>
-            <h3>まずは、ここから。</h3>
-            <p>接続すると、最初にスポーンするサーバーの入口です。ここから資源ワールドへ旅立ちます。</p>
-            <code>/saisei</code>
+            <span class="step-index">01</span>
+            <h3>初期スポーン</h3>
+            <p>接続すると最初にここに出ます。<code>/saisei</code> で資源ワールドへ移動できます。</p>
           </div>
         </article>
 
-        <article class="journey-step reverse">
+        <article class="journey-step">
           <figure class="journey-image">
             <img src="/2-saisei-ore.png" alt="資源ワールドsaiseiの採掘場" width="1920" height="1080" loading="lazy">
           </figure>
           <div class="journey-copy">
-            <span class="step-index">手順 02</span>
-            <p class="world-label">資源ワールド「saisei」</p>
-            <h3>資源を集め、仮拠点をつくる。</h3>
-            <p><code>/saisei</code> で資源ワールドへ。採掘や冒険で装備と建築資材を集め、まずは小さな仮拠点を作りましょう。</p>
-            <aside class="notice"><span aria-hidden="true">↻</span><p><strong>定期的に再生成されます</strong>saiseiの地形・建築物・設置物はリセットされます。</p></aside>
+            <span class="step-index">02</span>
+            <h3>資源ワールドで素材集め</h3>
+            <p>saiseiで鉱石や木材を集めて、仮拠点を作りましょう。</p>
+            <aside class="notice"><span aria-hidden="true">↻</span><p><strong>定期的にリセットされます</strong>地形・建築物・設置物は残りません。</p></aside>
           </div>
         </article>
 
@@ -83,10 +79,9 @@
             <img src="/3-protect-area.png" alt="金のシャベルで保護範囲を指定した建築物" width="1920" height="1080" loading="lazy">
           </figure>
           <div class="journey-copy">
-            <span class="step-index">手順 03</span>
-            <p class="world-label">領域保護</p>
-            <h3>大切なものを、きちんと守る。</h3>
-            <p>初期チェストは自動では保護されません。金のシャベルで土地の対角となる2点を指定すると、建築物やチェストをほかのプレイヤーから守れます。</p>
+            <span class="step-index">03</span>
+            <h3>土地を保護する</h3>
+            <p>金のシャベルで範囲を指定すると、建築物やチェストをほかのプレイヤーから守れます。初期チェストは自動では保護されません。</p>
             <ol class="claim-steps">
               <li><span>1</span>金のシャベルを作る</li>
               <li><span>2</span>保護する範囲の始点を右クリック</li>
@@ -98,15 +93,15 @@
 
       <div class="unlock-message">
         <span class="unlock-star" aria-hidden="true">✦</span>
-        <p class="eyebrow">新しい世界の開放</p>
-        <h3>遊び続けると、世界が広がる。</h3>
+        <p class="eyebrow">ワールドの開放</p>
+        <h3>永住できるワールドへ</h3>
         <p>サーバーでしばらく遊び、運営の確認が完了すると、永住できる2つのワールドへ行けるようになります。</p>
       </div>
 
       <div class="destination-heading">
         <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">拠点をつくる世界</p>
-        <h2>暮らす世界を選ぼう。</h2>
-        <p>どちらも原則リセットなし。集めたアイテムを持って、本格的な拠点づくりを始められます。</p>
+        <h2>拠点ワールド</h2>
+        <p>どちらも原則リセットなし。集めたアイテムを持ち込んで、本格的な拠点を作れます。</p>
       </div>
 
       <div class="destination-grid">
@@ -116,8 +111,8 @@
           <div class="destination-copy">
             <div class="destination-meta"><span>難易度：イージー</span><span>開拓・建築</span></div>
             <p class="world-label">開拓ワールド「kaitaku」</p>
-            <h3>思い描いた景色を、形に。</h3>
-            <p>穏やかな難易度で、建築や街づくりにじっくり取り組める開拓用ワールドです。</p>
+            <h3>建築・街づくり向け</h3>
+            <p>難易度イージー。モンスターを気にせず建築に集中できます。</p>
             <code>/kaitaku</code>
           </div>
         </article>
@@ -128,8 +123,8 @@
           <div class="destination-copy">
             <div class="destination-meta"><span>難易度：ハード</span><span>冒険・モンスター討伐</span></div>
             <p class="world-label">冒険ワールド「bouken」</p>
-            <h3>険しい世界を、生き抜こう。</h3>
-            <p>歯応えのあるサバイバルと冒険を楽しむ、上級者向けのワールドです。</p>
+            <h3>サバイバル重視</h3>
+            <p>難易度ハード。手応えのあるサバイバルをしたい人向けです。</p>
             <code>/bouken</code>
           </div>
         </article>
@@ -147,9 +142,9 @@
 
     <section id="about" class="section about-section">
       <div class="section-heading">
-        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">ほうき鯖について</p>
-        <h2>競わず、急がず、<br><span>自分のペースで。</span></h2>
-        <p>ほうき鯖は、最大9人の小さなサバイバルサーバー。ひとりで黙々と遊ぶのも、仲間と大きなものを作るのも自由です。</p>
+        <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">サーバーの特徴</p>
+        <h2>ほうき鯖について</h2>
+        <p>最大9人の小さなサバイバルサーバーです。ひとりで遊ぶのも、ほかの人と一緒に建築するのも自由です。</p>
       </div>
 
       <div class="server-values">
@@ -172,8 +167,8 @@
       <div class="community-glow" aria-hidden="true" />
       <div class="community-content">
         <p class="eyebrow"><img class="eyebrow-icon" src="/favicon.ico" alt="" width="18" height="18">困ったときは</p>
-        <h2>分からないことを、<br>聞いてみる。</h2>
-        <p>分からないことや困ったことがあれば、Discordでほかのプレイヤーに聞いてみてください。運営者への連絡にはXも利用できます。</p>
+        <h2>質問・連絡</h2>
+        <p>分からないことがあれば、Discordでほかのプレイヤーに聞いてみてください。運営者への連絡にはXも利用できます。</p>
         <div class="community-actions">
           <a v-if="discord" class="primary-button" :href="discord" target="_blank" rel="noreferrer">
             Discordを開く <span aria-hidden="true">↗</span>
@@ -537,20 +532,18 @@ h1 span { white-space: nowrap; }
     radial-gradient(circle at 88% 14%, rgba(75, 157, 166, 0.1), transparent 22%),
     #080d1b;
 }
-.journey-heading { margin-bottom: 90px; }
-.journey-list { display: grid; gap: 110px; }
-.journey-step {
+.journey-heading { margin-bottom: 50px; }
+.journey-list {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
-  gap: clamp(45px, 7vw, 90px);
-  align-items: center;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
 }
-.journey-step.reverse { grid-template-columns: minmax(300px, 0.75fr) minmax(0, 1.25fr); }
-.journey-step.reverse .journey-image { order: 2; }
+.journey-step { display: grid; gap: 22px; }
 .journey-image {
   position: relative;
   margin: 0;
-  aspect-ratio: 9 / 16;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -575,7 +568,7 @@ h1 span { white-space: nowrap; }
 .journey-copy { position: relative; }
 .step-index {
   display: block;
-  margin-bottom: 20px;
+  margin-bottom: 8px;
   color: var(--cyan);
   font-family: Consolas, monospace;
   font-size: 0.68rem;
@@ -591,8 +584,8 @@ h1 span { white-space: nowrap; }
   letter-spacing: 0.12em;
 }
 .journey-copy h3 {
-  margin-bottom: 20px;
-  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  margin-bottom: 12px;
+  font-size: 1.3rem;
   font-weight: 900;
   line-height: 1.3;
   letter-spacing: -0.035em;
@@ -652,7 +645,7 @@ code {
 .unlock-message {
   position: relative;
   max-width: 780px;
-  margin: 150px auto;
+  margin: 100px auto;
   padding: 55px clamp(28px, 6vw, 75px);
   border: 1px solid rgba(159, 140, 255, 0.3);
   border-radius: 18px;
@@ -837,11 +830,8 @@ code {
   .comet { top: 20%; right: -3%; width: 45vw; opacity: 0.65; }
   .section { padding-top: 95px; padding-bottom: 95px; }
   .server-values { grid-template-columns: 1fr; }
-  .journey-heading { margin-bottom: 60px; }
-  .journey-list { gap: 75px; }
-  .journey-step, .journey-step.reverse { grid-template-columns: 1fr; gap: 30px; }
-  .journey-step.reverse .journey-image { order: 0; }
-  .journey-image { aspect-ratio: 3 / 4; }
+  .journey-heading { margin-bottom: 40px; }
+  .journey-list { grid-template-columns: 1fr; gap: 50px; }
   .journey-copy { padding: 0 5px; }
   .unlock-message { margin: 105px auto; }
   .destination-grid { grid-template-columns: 1fr; }
